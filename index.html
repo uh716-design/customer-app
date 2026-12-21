@@ -24,9 +24,14 @@
 <body>
   <img src="./お客様対応管理チェックリスト.png">
   <h2>お客様対応管理</h2>
-  <p>アプリ起動検証用ページ</p>
+  <p>起動中…</p>
 <button onclick="location.href='https://script.google.com/macros/s/AKfycbwFCdo4MLpIxecXjr-D2Ma1c8hEwhDmJtako_dhxPQijUaghlb6VnWxXguNxC3vvsJn/exec'">
   アプリを開く
 </button>
+  <script>
+  setTimeout(function() {
+    document.querySelector("button").click();
+  }, 1000);
+</script>
 </body>
 </html>
